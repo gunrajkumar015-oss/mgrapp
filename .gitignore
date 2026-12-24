@@ -1,6 +1,7 @@
 venv/
+.venv
 node_modules/
 __pycache__/
 db.squlite3
-staticfiles/
+static/
 media/
